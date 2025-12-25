@@ -1,0 +1,19 @@
+SVM Classification Results
+============================================================
+Training samples: 40000
+Test samples: 10000
+Feature dimension: 8192
+Kernel: RBF
+Test Accuracy: 63.21%
+
+Per-class accuracy:
+  airplane    : 69.53%
+  automobile  : 74.26%
+  bird        : 50.32%
+  cat         : 47.64%
+  deer        : 55.77%
+  dog         : 48.59%
+  frog        : 73.47%
+  horse       : 66.02%
+  ship        : 78.56%
+  truck       : 67.81%
